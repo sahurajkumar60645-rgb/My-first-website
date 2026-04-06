@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Advocate Raj Kumar Sahu | Criminal Lawyer | Bilaspur High Court</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+  :root {
+    --navy: #0a1628;
+    --navy-mid: #112240;
+    --navy-light: #1a3260;
+    --gold: #c9922a;
+    --gold-light: #e8b84b;
+    --gold-pale: #f5e6c8;
+    --cream: #faf6ef;
+    --white: #ffffff;
+    --text-dark: #1a1a2e;
+    --text-muted: #6b7280;
+    --border: rgba(201,146,42,0.25);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ───── NAV ───── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 72px;
+    background: rgba(10,22,40,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,146,42,0.2);
+    transition: all 0.3s;
+  }
+  nav.scrolled {
+    height: 60px;
+    background: rgba(10,22,40,0.98);
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 12px; text-decoration: none;
+  }
+  .nav-logo-icon {
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; color: var(--navy);
+  }
+  .nav-logo-text { line-height: 1; }
+  .nav-logo-text span:first-child {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px; font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.02em;
+  }
+  .nav-logo-text span:last-child {
+    display: block;
+    font-size: 11px; color: var(--gold-light);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .nav-links {
+    display: flex; gap: 32px; list-style: none;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 13.5px; letter-spacing: 0.04em;
+    transition: color 0.2s;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute; bottom: -3px; left: 0; right: 0; height: 1px;
+    background: var(--gold); transform: scaleX(0); transition: transform 0.25s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-links a:hover::after { transform: scaleX(1); }
+  .nav-cta {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--navy) !important;
+    padding: 8px 20px; border-radius: 4px;
+    font-weight: 500; font-size: 13px !important;
+    transition: opacity 0.2s !important;
+  }
+  .nav-cta:hover { opacity: 0.88; }
+  .nav-cta::after { display: none !important; }
+  .hamburger {
+    display: none; background: none; border: none; cursor: pointer;
+    flex-direction: column; gap: 5px; padding: 4px;
+  }
+  .hamburger span {
+    display: block; width: 24px; height: 2px;
+    background: var(--white); transition: all 0.3s;
+  }
+  .mobile-menu {
+    display: none; position: fixed; top: 72px; left: 0; right: 0; z-index: 999;
+    background: var(--navy); padding: 20px 5% 30px;
+    border-bottom: 2px solid var(--gold);
+    flex-direction: column; gap: 0;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    color: rgba(255,255,255,0.85); text-decoration: none;
+    padding: 14px 0; font-size: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    display: block;
+  }
+  .mobile-menu a:last-child { border-bottom: none; }
+
+  /* ───── HERO ───── */
+  #hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex; align-items: center;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(135deg, rgba(10,22,40,0.97) 0%, rgba(10,22,40,0.82) 50%, rgba(17,34,64,0.88) 100%),
+      url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1600&q=80') center/cover no-repeat;
+  }
+  .hero-pattern {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 50%, rgba(201,146,42,0.08) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(201,146,42,0.06) 0%, transparent 40%);
+  }
+  .hero-lines {
+    position: absolute; inset: 0; overflow: hidden;
+    opacity: 0.06;
+    background-image: repeating-linear-gradient(
+      90deg, var(--gold) 0px, var(--gold) 1px, transparent 1px, transparent 80px
+    ), repeating-linear-gradient(
+      0deg, var(--gold) 0px, var(--gold) 1px, transparent 1px, transparent 80px
+    );
+  }
+  .hero-content {
+    position: relative; z-index: 1;
+    width: 90%; max-width: 900px;
+    margin: 0 auto;
+    padding: 120px 0 80px;
+    animation: fadeUp 1s ease both;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(201,146,42,0.15);
+    border: 1px solid rgba(201,146,42,0.35);
+    color: var(--gold-light); font-size: 12px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    padding: 6px 16px; border-radius: 20px;
+    margin-bottom: 24px;
+  }
+  .hero-badge i { font-size: 10px; }
+  h1.hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    font-weight: 900; line-height: 1.06;
+    color: var(--white);
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+  }
+  h1.hero-name em {
+    font-style: italic;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.15em; text-transform: uppercase;
+    margin-bottom: 28px;
+    font-weight: 300;
+  }
+  .hero-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.3rem, 3vw, 1.85rem);
+    color: rgba(255,255,255,0.88);
+    font-style: italic; font-weight: 400;
+    max-width: 640px;
+    line-height: 1.5;
+    margin-bottom: 40px;
+  }
+  .hero-divider {
+    width: 80px; height: 2px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    margin-bottom: 40px;
+  }
+  .hero-stats {
+    display: flex; gap: 40px; margin-bottom: 48px;
+    flex-wrap: wrap;
+  }
+  .hero-stat { text-align: left; }
+  .hero-stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; font-weight: 700;
+    color: var(--gold-light); line-height: 1;
+  }
+  .hero-stat-label {
+    font-size: 11.5px; color: rgba(255,255,255,0.5);
+    letter-spacing: 0.08em; text-transform: uppercase;
+    margin-top: 4px;
+  }
+  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--navy);
+    padding: 15px 32px; border-radius: 4px;
+    font-size: 14px; font-weight: 500; letter-spacing: 0.04em;
+    text-decoration: none; border: none; cursor: pointer;
+    transition: all 0.25s;
+    box-shadow: 0 4px 24px rgba(201,146,42,0.4);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(201,146,42,0.5);
+  }
+  .btn-outline {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: transparent;
+    color: var(--white);
+    padding: 15px 32px; border-radius: 4px;
+    font-size: 14px; font-weight: 500; letter-spacing: 0.04em;
+    text-decoration: none; border: 1px solid rgba(255,255,255,0.3);
+    cursor: pointer; transition: all 0.25s;
+  }
+  .btn-outline:hover {
+    background: rgba(255,255,255,0.07);
+    border-color: rgba(255,255,255,0.6);
+    transform: translateY(-2px);
+  }
+  .scroll-hint {
+    position: absolute; bottom: 32px; left: 50%;
+    transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    color: rgba(255,255,255,0.3); font-size: 11px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    animation: bounce 2s infinite;
+  }
+  .scroll-hint i { font-size: 16px; }
+
+  /* ───── SECTION COMMON ───── */
+  section { padding: 100px 5%; }
+  .section-label {
+    display: inline-block;
+    font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 12px;
+    font-weight: 500;
+  }
+  .section-label::before {
+    content: ''; display: inline-block;
+    width: 28px; height: 1px; background: var(--gold);
+    vertical-align: middle; margin-right: 8px;
+  }
+  h2.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700; line-height: 1.15;
+    color: var(--navy);
+    margin-bottom: 20px;
+  }
+  h2.section-title.light { color: var(--white); }
+  .section-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem; color: var(--text-muted);
+    font-style: italic; max-width: 560px; line-height: 1.65;
+  }
+  .section-sub.light { color: rgba(255,255,255,0.6); }
+
+  /* ───── ABOUT ───── */
+  #about { background: var(--white); }
+  .about-grid {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+  }
+  .about-img-wrap {
+    position: relative;
+  }
+  .about-img-frame {
+    width: 100%; padding-bottom: 120%;
+    position: relative;
+    background: linear-gradient(135deg, #e8eaf0 0%, #d0d4e0 100%);
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(10,22,40,0.18);
+  }
+  .about-img-frame img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%; object-fit: cover;
+  }
+  .about-img-placeholder {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 12px; color: rgba(10,22,40,0.3);
+  }
+  .about-img-placeholder i { font-size: 64px; }
+  .about-img-placeholder p { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .about-img-badge {
+    position: absolute; bottom: -20px; right: -20px;
+    background: var(--navy);
+    color: var(--white); padding: 20px 24px;
+    border-radius: 2px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(10,22,40,0.25);
+    border-top: 3px solid var(--gold);
+  }
+  .about-img-badge strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem; color: var(--gold-light);
+    line-height: 1;
+  }
+  .about-img-badge span { font-size: 11px; letter-spacing: 0.08em; color: rgba(255,255,255,0.6); }
+  .about-content { }
+  .about-intro {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem; font-style: italic;
+    color: var(--navy-light); line-height: 1.7;
+    margin-bottom: 24px;
+    padding-left: 20px; border-left: 3px solid var(--gold);
+  }
+  .about-text {
+    font-size: 15px; line-height: 1.8; color: #4a5568;
+    margin-bottom: 32px;
+  }
+  .about-tags {
+    display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 36px;
+  }
+  .about-tag {
+    padding: 6px 14px; border-radius: 20px;
+    font-size: 12.5px; letter-spacing: 0.04em;
+    background: var(--gold-pale); color: var(--navy);
+    font-weight: 500;
+  }
+  .about-courts {
+    display: flex; gap: 24px; flex-wrap: wrap;
+  }
+  .about-court {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 13.5px; color: var(--navy-mid);
+  }
+  .about-court i { color: var(--gold); font-size: 14px; }
+
+  /* ───── SERVICES ───── */
+  #services { background: var(--cream); }
+  .services-header { max-width: 1200px; margin: 0 auto 60px; }
+  .services-grid {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;
+  }
+  .service-card {
+    background: var(--white);
+    border: 1px solid rgba(10,22,40,0.07);
+    border-radius: 2px;
+    padding: 36px 32px;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: ''; position: absolute;
+    top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.35s;
+  }
+  .service-card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(10,22,40,0.12); }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-icon {
+    width: 56px; height: 56px;
+    background: var(--gold-pale); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-size: 22px;
+    margin-bottom: 20px;
+    transition: all 0.3s;
+  }
+  .service-card:hover .service-icon {
+    background: var(--gold); color: var(--white);
+  }
+  .service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem; font-weight: 600;
+    color: var(--navy); margin-bottom: 10px;
+  }
+  .service-card p {
+    font-size: 14px; line-height: 1.75; color: var(--text-muted);
+  }
+
+  /* ───── WHY CHOOSE US ───── */
+  #why {
+    background: var(--navy);
+    position: relative; overflow: hidden;
+  }
+  #why::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 60% 50%, rgba(201,146,42,0.08) 0%, transparent 65%);
+  }
+  .why-inner { max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; }
+  .why-header { margin-bottom: 60px; }
+  .why-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px;
+  }
+  .why-card {
+    padding: 36px 28px;
+    border: 1px solid rgba(201,146,42,0.15);
+    border-radius: 2px;
+    transition: all 0.3s;
+    background: rgba(255,255,255,0.03);
+  }
+  .why-card:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(201,146,42,0.4);
+    transform: translateY(-4px);
+  }
+  .why-card-icon {
+    font-size: 28px; color: var(--gold);
+    margin-bottom: 16px; display: block;
+  }
+  .why-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem; font-weight: 600;
+    color: var(--white); margin-bottom: 10px;
+  }
+  .why-card p {
+    font-size: 13.5px; line-height: 1.75;
+    color: rgba(255,255,255,0.5);
+  }
+
+  /* ───── TESTIMONIALS ───── */
+  #testimonials { background: var(--white); }
+  .testimonials-header { max-width: 1200px; margin: 0 auto 56px; }
+  .testimonials-grid {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;
+  }
+  .testimonial-card {
+    background: var(--cream);
+    border: 1px solid rgba(201,146,42,0.15);
+    border-radius: 2px; padding: 36px 32px;
+    position: relative; transition: all 0.3s;
+  }
+  .testimonial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 48px rgba(10,22,40,0.1);
+    border-color: rgba(201,146,42,0.35);
+  }
+  .testimonial-quote {
+    font-size: 56px; line-height: 0.6;
+    color: var(--gold); opacity: 0.3;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 16px;
+  }
+  .testimonial-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.12rem; font-style: italic;
+    line-height: 1.72; color: var(--navy);
+    margin-bottom: 24px;
+  }
+  .testimonial-stars { color: var(--gold); font-size: 13px; letter-spacing: 2px; margin-bottom: 16px; }
+  .testimonial-author {
+    display: flex; align-items: center; gap: 12px;
+  }
+  .testimonial-avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold-light); font-size: 16px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700; flex-shrink: 0;
+  }
+  .testimonial-name {
+    font-weight: 500; font-size: 14px; color: var(--navy);
+  }
+  .testimonial-role { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+  /* ───── CONTACT ───── */
+  #contact { background: var(--cream); }
+  .contact-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start;
+  }
+  .contact-info { }
+  .contact-info h2 { margin-bottom: 16px; }
+  .contact-detail-list { margin: 36px 0; display: flex; flex-direction: column; gap: 20px; }
+  .contact-detail {
+    display: flex; align-items: flex-start; gap: 16px;
+  }
+  .contact-detail-icon {
+    width: 44px; height: 44px; flex-shrink: 0;
+    background: var(--navy); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-size: 16px;
+  }
+  .contact-detail-text strong { display: block; font-size: 13px; color: var(--text-muted); letter-spacing: 0.05em; margin-bottom: 2px; }
+  .contact-detail-text a, .contact-detail-text span {
+    font-size: 15px; color: var(--navy); text-decoration: none; font-weight: 500;
+    transition: color 0.2s;
+  }
+  .contact-detail-text a:hover { color: var(--gold); }
+  .map-wrap {
+    border-radius: 2px; overflow: hidden;
+    border: 1px solid rgba(10,22,40,0.1);
+    box-shadow: 0 4px 24px rgba(10,22,40,0.1);
+  }
+  .map-wrap iframe { display: block; }
+
+  /* ───── FORM ───── */
+  .contact-form-wrap {
+    background: var(--white);
+    padding: 44px 40px; border-radius: 2px;
+    border: 1px solid rgba(10,22,40,0.07);
+    box-shadow: 0 8px 40px rgba(10,22,40,0.07);
+  }
+  .form-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem; font-weight: 700;
+    color: var(--navy); margin-bottom: 6px;
+  }
+  .form-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 28px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-group { margin-bottom: 18px; }
+  .form-group label {
+    display: block; font-size: 12.5px; font-weight: 500;
+    color: var(--navy); letter-spacing: 0.06em;
+    text-transform: uppercase; margin-bottom: 7px;
+  }
+  .form-group input, .form-group textarea, .form-group select {
+    width: 100%; padding: 12px 16px;
+    border: 1.5px solid #e2e6ed;
+    border-radius: 3px; font-size: 14.5px;
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream); color: var(--navy);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+  }
+  .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201,146,42,0.12);
+    background: var(--white);
+  }
+  .form-group textarea { resize: vertical; min-height: 110px; }
+  .form-error { font-size: 12px; color: #e53e3e; margin-top: 5px; display: none; }
+  .form-error.show { display: block; }
+  .btn-submit {
+    width: 100%; padding: 15px;
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    color: var(--white); border: none; border-radius: 3px;
+    font-size: 14.5px; font-weight: 500; letter-spacing: 0.06em;
+    cursor: pointer; transition: all 0.25s;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .btn-submit:hover {
+    background: linear-gradient(135deg, var(--navy-mid), var(--navy));
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(10,22,40,0.3);
+  }
+  .form-success {
+    display: none; text-align: center; padding: 20px;
+    background: #f0fff4; border: 1px solid #9ae6b4; border-radius: 4px;
+    color: #276749; margin-top: 16px;
+  }
+
+  /* ───── FOOTER ───── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.7);
+    padding: 64px 5% 32px;
+  }
+  .footer-grid {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1.2fr; gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 32px;
+  }
+  .footer-brand-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem; font-weight: 700; color: var(--white);
+    margin-bottom: 6px;
+  }
+  .footer-brand-sub {
+    font-size: 12px; color: var(--gold-light); letter-spacing: 0.1em;
+    text-transform: uppercase; margin-bottom: 16px;
+  }
+  .footer-desc { font-size: 13.5px; line-height: 1.75; margin-bottom: 20px; max-width: 260px; }
+  .footer-social { display: flex; gap: 10px; }
+  .footer-social a {
+    width: 36px; height: 36px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.6); font-size: 14px;
+    text-decoration: none; transition: all 0.2s;
+  }
+  .footer-social a:hover {
+    background: var(--gold); border-color: var(--gold); color: var(--navy);
+  }
+  .footer-col h4 {
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold-light); margin-bottom: 18px; font-weight: 500;
+  }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-col ul a {
+    color: rgba(255,255,255,0.55); text-decoration: none; font-size: 13.5px;
+    transition: color 0.2s;
+  }
+  .footer-col ul a:hover { color: var(--white); }
+  .footer-contact-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    font-size: 13px; margin-bottom: 12px;
+  }
+  .footer-contact-item i { color: var(--gold); margin-top: 2px; flex-shrink: 0; width: 14px; }
+  .footer-bottom {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .footer-bottom p { font-size: 12.5px; }
+  .footer-bottom span { color: var(--gold-light); }
+
+  /* ───── WHATSAPP ───── */
+  .whatsapp-btn {
+    position: fixed; bottom: 28px; right: 28px; z-index: 9999;
+    width: 58px; height: 58px; border-radius: 50%;
+    background: #25d366;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 26px; text-decoration: none;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+    transition: all 0.3s;
+    animation: pulse-wa 2.5s infinite;
+  }
+  .whatsapp-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 32px rgba(37,211,102,0.65);
+  }
+  .whatsapp-tooltip {
+    position: absolute; right: 70px; top: 50%; transform: translateY(-50%);
+    background: var(--navy); color: white;
+    padding: 6px 12px; border-radius: 4px;
+    font-size: 12.5px; white-space: nowrap;
+    opacity: 0; pointer-events: none; transition: opacity 0.2s;
+  }
+  .whatsapp-btn:hover .whatsapp-tooltip { opacity: 1; }
+
+  /* ───── ANIMATIONS ───── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(32px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50%       { transform: translateX(-50%) translateY(8px); }
+  }
+  @keyframes pulse-wa {
+    0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.5); }
+    50%       { box-shadow: 0 4px 28px rgba(37,211,102,0.8), 0 0 0 8px rgba(37,211,102,0.1); }
+  }
+  .reveal {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ───── RESPONSIVE ───── */
+  @media(max-width: 1024px) {
+    .about-grid { grid-template-columns: 1fr; gap: 48px; }
+    .about-img-wrap { max-width: 480px; }
+    .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media(max-width: 768px) {
+    section { padding: 72px 5%; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-stats { gap: 28px; }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .about-img-badge { right: 0; }
+  }
+  @media(max-width: 480px) {
+    .hero-actions { flex-direction: column; }
+    .btn-primary, .btn-outline { width: 100%; justify-content: center; }
+    .contact-form-wrap { padding: 32px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <div class="nav-logo-icon"><i class="fas fa-balance-scale"></i></div>
+    <div class="nav-logo-text">
+      <span>Raj Kumar Sahu</span>
+      <span>Advocate & Legal Counsel</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact" class="nav-cta">Book Consultation</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#why" onclick="closeMobile()">Why Choose Us</a>
+  <a href="#testimonials" onclick="closeMobile()">Testimonials</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="tel:+919407616152" style="color:var(--gold-light)"><i class="fas fa-phone" style="margin-right:8px"></i>+91 94076 16152</a>
+</div>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fas fa-gavel"></i> High Court Advocate · Bilaspur, Chhattisgarh</div>
+    <h1 class="hero-name">Advocate<br><em>Raj Kumar Sahu</em></h1>
+    <p class="hero-title">Criminal Lawyer &amp; Legal Counsel</p>
+    <div class="hero-divider"></div>
+    <p class="hero-tagline">"Trusted Legal Expertise — Defending Your Rights with Strategy &amp; Integrity."</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">10+</div>
+        <div class="hero-stat-label">Years Experience</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">500+</div>
+        <div class="hero-stat-label">Cases Handled</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">2</div>
+        <div class="hero-stat-label">Court Levels</div>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary"><i class="fas fa-calendar-check"></i> Book Consultation</a>
+      <a href="tel:+919407616152" class="btn-outline"><i class="fas fa-phone"></i> Call Now</a>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>Scroll</span><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-img-wrap reveal">
+      <div class="about-img-frame">
+        <div class="about-img-placeholder">
+          <i class="fas fa-user-tie"></i>
+          <p>Advocate Photo</p>
+        </div>
+      </div>
+      <div class="about-img-badge">
+        <strong>10+</strong>
+        <span>Years in Practice</span>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <span class="section-label">About the Advocate</span>
+      <h2 class="section-title">Raj Kumar Sahu</h2>
+      <p class="about-intro">
+        A seasoned criminal lawyer known for strong case strategy and a deeply client-focused approach, practicing at the High Court and District Courts of Chhattisgarh.
+      </p>
+      <p class="about-text">
+        With over 10 years of dedicated legal practice, Advocate Raj Kumar Sahu has built a reputation as one of Bilaspur's most trusted legal professionals. His practice spans criminal defense, civil litigation, corporate law, and family matters — offering comprehensive legal solutions under one roof.
+      </p>
+      <p class="about-text">
+        Advocate Sahu's mission is simple: provide every client with clear, honest, and effective legal representation — from the first consultation to the final verdict. His transparent approach to fees and unwavering commitment to justice have earned the trust of hundreds of families across Chhattisgarh.
+      </p>
+      <div class="about-tags">
+        <span class="about-tag">Strong Case Strategy</span>
+        <span class="about-tag">Client-Focused Approach</span>
+        <span class="about-tag">Transparent Fees</span>
+        <span class="about-tag">Criminal Defense Expert</span>
+      </div>
+      <div class="about-courts">
+        <div class="about-court"><i class="fas fa-landmark"></i> Chhattisgarh High Court</div>
+        <div class="about-court"><i class="fas fa-building"></i> District Courts</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section id="services">
+  <div class="services-header reveal">
+    <span class="section-label">Practice Areas</span>
+    <h2 class="section-title">Legal Services Offered</h2>
+    <p class="section-sub">Comprehensive legal representation across multiple practice areas — personalized to your needs.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-gavel"></i></div>
+      <h3>Civil Litigation</h3>
+      <p>Expert representation in civil disputes, contract disagreements, and all matters before civil courts — ensuring your rights are protected with precision.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+      <h3>Criminal Defense</h3>
+      <p>Vigorous defense in criminal cases ranging from bail applications to full trial representation — with a track record of strong courtroom advocacy.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+      <h3>Corporate Law</h3>
+      <p>Advising businesses on legal compliance, corporate disputes, contracts, and regulatory matters — safeguarding your commercial interests.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-heart"></i></div>
+      <h3>Family Law</h3>
+      <p>Sensitive handling of divorce proceedings, child custody battles, maintenance matters, and other family disputes with care and discretion.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-map-marked-alt"></i></div>
+      <h3>Property &amp; Land Disputes</h3>
+      <p>Resolving complex property disputes, title verification, encroachment matters, and land acquisition cases with detailed legal analysis.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-comments"></i></div>
+      <h3>Legal Consultation</h3>
+      <p>One-on-one consultations to assess your legal situation, understand your options, and plan a clear course of action — honestly and efficiently.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY CHOOSE US ── -->
+<section id="why">
+  <div class="why-inner">
+    <div class="why-header reveal">
+      <span class="section-label" style="color:var(--gold)">Why Choose Us</span>
+      <h2 class="section-title light">Your Case Deserves<br>The Best Advocate</h2>
+      <p class="section-sub light">Decades of experience, unwavering integrity, and a proven track record — here's what sets Advocate Raj Kumar Sahu apart.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <i class="fas fa-trophy why-card-icon"></i>
+        <h3>10+ Years of Experience</h3>
+        <p>Deep, battle-tested knowledge across criminal, civil, and corporate law at both the High Court and District Court levels.</p>
+      </div>
+      <div class="why-card reveal">
+        <i class="fas fa-chess-king why-card-icon"></i>
+        <h3>Strong Case Strategy</h3>
+        <p>Every case is studied meticulously and approached with a customized legal strategy designed to achieve the best possible outcome.</p>
+      </div>
+      <div class="why-card reveal">
+        <i class="fas fa-user-check why-card-icon"></i>
+        <h3>Client-Centered Focus</h3>
+        <p>You are kept informed at every step. No legal jargon — just clear, honest communication from consultation to conclusion.</p>
+      </div>
+      <div class="why-card reveal">
+        <i class="fas fa-hand-holding-usd why-card-icon"></i>
+        <h3>Transparent Fees</h3>
+        <p>No hidden charges. Clear fee structures are discussed upfront so you can proceed with confidence and without financial surprises.</p>
+      </div>
+      <div class="why-card reveal">
+        <i class="fas fa-university why-card-icon"></i>
+        <h3>High Court Practice</h3>
+        <p>Extensive experience practicing before the Chhattisgarh High Court, bringing senior-level advocacy to every case.</p>
+      </div>
+      <div class="why-card reveal">
+        <i class="fas fa-clock why-card-icon"></i>
+        <h3>Prompt Response</h3>
+        <p>Legal matters are urgent. Quick response time and availability ensure you're never left waiting when it matters most.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section id="testimonials">
+  <div class="testimonials-header reveal">
+    <span class="section-label">Client Testimonials</span>
+    <h2 class="section-title">What Our Clients Say</h2>
+    <p class="section-sub">Hundreds of satisfied clients across Bilaspur and Chhattisgarh have trusted Advocate Raj Kumar Sahu with their most critical legal matters.</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">Very professional and knowledgeable. He handled my criminal case smoothly and explained every legal step clearly. I always knew what was happening and felt in safe hands throughout.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">R</div>
+        <div>
+          <div class="testimonial-name">Ramesh Verma</div>
+          <div class="testimonial-role">Criminal Defense Client</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">One of the best advocates in Bilaspur High Court — quick response and strong courtroom representation. He knows the law and knows how to present a case. Highly impressive.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">S</div>
+        <div>
+          <div class="testimonial-name">Sunita Patel</div>
+          <div class="testimonial-role">High Court Client</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">Highly recommended for criminal matters. Transparent fees and very supportive throughout the case. He genuinely cares about his clients and it shows in every interaction.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">A</div>
+        <div>
+          <div class="testimonial-name">Anil Kumar Sharma</div>
+          <div class="testimonial-role">Property Dispute Client</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-info reveal">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Book Your<br>Consultation</h2>
+      <p class="section-sub">Reach out today for a confidential discussion about your legal matter. Your first step toward resolution starts here.</p>
+      <div class="contact-detail-list">
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="contact-detail-text">
+            <strong>Office Address</strong>
+            <span>In front of Kurmi Samaj Bhavan, Chakarbhata, Bilaspur, Chhattisgarh – 495220</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="contact-detail-text">
+            <strong>Phone / WhatsApp</strong>
+            <a href="tel:+919407616152">+91 94076 16152</a>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-detail-text">
+            <strong>Email Address</strong>
+            <a href="mailto:rajkumarsahu@legal.com">rajkumarsahu@legal.com</a>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+          <div class="contact-detail-text">
+            <strong>Office Hours</strong>
+            <span>Mon – Sat: 9:00 AM – 7:00 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.456!2d82.0!3d22.08!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a280b0000000001%3A0x0!2sChakarbhata%2C+Bilaspur%2C+Chhattisgarh!5e0!3m2!1sen!2sin!4v1"
+          width="100%" height="220" style="border:0;" allowfullscreen loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap reveal">
+      <p class="form-title">Send a Message</p>
+      <p class="form-sub">Fill in the form below and Advocate Sahu will respond within 24 hours.</p>
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Full Name *</label>
+            <input type="text" id="fname" name="fname" placeholder="Your full name"/>
+            <div class="form-error" id="fnameErr">Please enter your name.</div>
+          </div>
+          <div class="form-group">
+            <label for="fphone">Phone Number *</label>
+            <input type="tel" id="fphone" name="fphone" placeholder="+91 XXXXX XXXXX"/>
+            <div class="form-error" id="fphoneErr">Please enter a valid 10-digit phone number.</div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="femail">Email Address</label>
+          <input type="email" id="femail" name="femail" placeholder="your@email.com"/>
+          <div class="form-error" id="femailErr">Please enter a valid email address.</div>
+        </div>
+        <div class="form-group">
+          <label for="fservice">Matter Type</label>
+          <select id="fservice" name="fservice">
+            <option value="">Select area of concern…</option>
+            <option>Criminal Defense</option>
+            <option>Civil Litigation</option>
+            <option>Family Law (Divorce / Custody)</option>
+            <option>Property &amp; Land Disputes</option>
+            <option>Corporate Law</option>
+            <option>Legal Consultation</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fmsg">Your Message *</label>
+          <textarea id="fmsg" name="fmsg" placeholder="Briefly describe your legal matter…"></textarea>
+          <div class="form-error" id="fmsgErr">Please describe your legal matter.</div>
+        </div>
+        <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle" style="font-size:24px;color:#38a169;margin-bottom:8px;display:block"></i>
+          <strong>Message Sent Successfully!</strong><br>
+          <span style="font-size:13px">Advocate Raj Kumar Sahu will contact you within 24 hours.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-text">Advocate Raj Kumar Sahu</div>
+      <div class="footer-brand-sub">Criminal Lawyer &amp; Legal Counsel</div>
+      <p class="footer-desc">Trusted legal representation at the High Court and District Courts of Chhattisgarh. Serving Bilaspur and surrounding regions with integrity and expertise.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://wa.me/919407616152" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:+919407616152" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Practice Areas</h4>
+      <ul>
+        <li><a href="#services">Criminal Defense</a></li>
+        <li><a href="#services">Civil Litigation</a></li>
+        <li><a href="#services">Family Law</a></li>
+        <li><a href="#services">Property Disputes</a></li>
+        <li><a href="#services">Corporate Law</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <div class="footer-contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Chakarbhata, Bilaspur, CG – 495220</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-phone-alt"></i>
+        <a href="tel:+919407616152" style="color:inherit;text-decoration:none">+91 94076 16152</a>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-envelope"></i>
+        <a href="mailto:rajkumarsahu@legal.com" style="color:inherit;text-decoration:none">rajkumarsahu@legal.com</a>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-balance-scale"></i>
+        <span>High Court &amp; District Courts</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <span>Advocate Raj Kumar Sahu</span>. All rights reserved.</p>
+    <p style="font-size:12px">Designed for legal excellence · Bilaspur, Chhattisgarh</p>
+  </div>
+</footer>
+
+<!-- ── WHATSAPP ── -->
+<a href="https://wa.me/919407616152?text=Hello%20Advocate%20Raj%20Kumar%20Sahu%2C%20I%20need%20legal%20consultation."
+   class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+  <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+</a>
+
+<script>
+  // NAV SCROLL
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // HAMBURGER
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMobile() { mobileMenu.classList.remove('open'); }
+
+  // INTERSECTION OBSERVER (reveal)
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  // FORM VALIDATION
+  const form = document.getElementById('contactForm');
+  function showErr(id, show) {
+    document.getElementById(id).classList.toggle('show', show);
+  }
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    let valid = true;
+    const name  = document.getElementById('fname').value.trim();
+    const phone = document.getElementById('fphone').value.trim();
+    const email = document.getElementById('femail').value.trim();
+    const msg   = document.getElementById('fmsg').value.trim();
+
+    showErr('fnameErr',  !name);
+    showErr('fphoneErr', !/^[6-9]\d{9}$/.test(phone.replace(/\D/g,'')));
+    showErr('femailErr', email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+    showErr('fmsgErr',   !msg);
+
+    if (!name) valid = false;
+    if (!/^[6-9]\d{9}$/.test(phone.replace(/\D/g,''))) valid = false;
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) valid = false;
+    if (!msg) valid = false;
+
+    if (valid) {
+      form.querySelectorAll('input,textarea,select,button').forEach(el => el.disabled = true);
+      setTimeout(() => {
+        document.getElementById('formSuccess').style.display = 'block';
+      }, 400);
+    }
+  });
+
+  // SMOOTH SCROLL for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
